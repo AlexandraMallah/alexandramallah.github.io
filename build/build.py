@@ -392,7 +392,34 @@ body += '''
           <h3><span class="en">Film</span><span class="fr">Film</span></h3>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t">«&nbsp;L\'histoire d\'une perte : le cas du MNATP&nbsp;»</p>
-            <p class="src"><span class="en">Documentary film (31\'07). Direction: Alexandra Mallah &amp; Guillaume Meigneux; editing: Alexandra Mallah. EC-45/85 research programme. With film capsules documenting each interview.</span><span class="fr">Film documentaire (31\'07). Réalisation : Alexandra Mallah &amp; Guillaume Meigneux ; montage : Alexandra Mallah. Programme EC-45/85. Accompagné de capsules filmiques de restitution des entretiens.</span> · <a class="online" href="https://vimeo.com/605535419" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">View on Vimeo</span><span class="fr">Voir sur Vimeo</span></span><span aria-hidden="true">↗</span></a></p></div></div>
+            <p class="src"><span class="en">Documentary film (31\'07). Direction: Alexandra Mallah &amp; Guillaume Meigneux; editing: Alexandra Mallah. EC-45/85 research programme.</span><span class="fr">Film documentaire (31\'07). Réalisation : Alexandra Mallah &amp; Guillaume Meigneux ; montage : Alexandra Mallah. Programme EC-45/85.</span> · <a class="online" href="https://vimeo.com/605535419" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">View on Vimeo</span><span class="fr">Voir sur Vimeo</span></span><span aria-hidden="true">↗</span></a></p></div></div>
+        </div>
+        <div class="group">
+          <h3><span class="en">Film capsules</span><span class="fr">Capsules filmiques</span></h3>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Marie-Charlotte Calafat — Head of Collections, Mucem</span><span class="fr">Marie-Charlotte Calafat — responsable des collections, Mucem</span></p>
+            <p class="src"><span class="en">Entretien ex situ. MNATP collections transferred to Mucem, Marseille.</span><span class="fr">Entretien ex situ. Collections du MNATP transférées au Mucem, Marseille.</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Laurent Lehmann — Agence Dubuisson</span><span class="fr">Laurent Lehmann — Agence Dubuisson</span></p>
+            <p class="src"><span class="en">Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span><span class="fr">Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">François Goven — Inspector General of Heritage</span><span class="fr">François Goven — Inspecteur général des Patrimoines</span></p>
+            <p class="src"><span class="en">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span><span class="fr">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Martine Segalen — Socio-anthropologist</span><span class="fr">Martine Segalen — Socio-anthropologue</span></p>
+            <p class="src"><span class="en">Entretien in situ. MNATP (worked there 1972–1996). Jardin d\'acclimatation, Paris.</span><span class="fr">Entretien in situ. MNATP (y a travaillé de 1972 à 1996). Jardin d\'acclimatation, Paris.</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Camille Robert — Filmmaker</span><span class="fr">Camille Robert — Réalisatrice</span></p>
+            <p class="src"><span class="en">Entretien ex situ. Filmed the closure of the MNATP (2012–2013).</span><span class="fr">Entretien ex situ. A filmé la fermeture du MNATP (2012–2013).</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Laurent Dreano — Director, Maison de la culture d\'Amiens</span><span class="fr">Laurent Dreano — Directeur, Maison de la culture d\'Amiens</span></p>
+            <p class="src"><span class="en">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Jérôme Araujo — Secretary General, Maison de la culture d\'Amiens</span><span class="fr">Jérôme Araujo — Secrétaire général, Maison de la culture d\'Amiens</span></p>
+            <p class="src"><span class="en">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t"><span class="en">Jean-Maur Lyonnet — Architect, collaborator of Oscar Niemeyer</span><span class="fr">Jean-Maur Lyonnet — Architecte, collaborateur d\'Oscar Niemeyer</span></p>
+            <p class="src"><span class="en">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span><span class="fr">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span></p></div></div>
         </div>
         <div class="group">
           <h3><span class="en">Public presentation</span><span class="fr">Présentation publique</span></h3>
