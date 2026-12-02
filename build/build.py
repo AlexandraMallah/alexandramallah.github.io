@@ -428,7 +428,6 @@ body += '''
     </div>
     </div></div>
     %s
-    <p class="proj-copy"><span class="foot-lic"><span class="en">Photo: Antoine Leriche / Maison de la culture d\'Amiens</span><span class="fr">Photo : Antoine Leriche / Maison de la culture d\'Amiens</span></span></p>
   </div>
 </section>
 ''' % (wm('ec4585'), L("← Projects","← Projets"),
