@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=166
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=167
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -173,6 +173,7 @@ def L(en,fr): return '<span class="en">%s</span><span class="fr">%s</span>'%(en,
 DT=L("Geography of the invisible","Géographie de l'invisible")
 MT=L("Appropriating public space","Appropriation de l'espace public")
 PT=L("Cross-border mobilities","Mobilités transfrontalières")
+ET=L("EC-45/85","EC-45/85")
 def wm(pid,full=False,img="acces.jpg"): return '<div class="proj-wm%s" aria-hidden="true"><img src="images/projets/%s/%s?v=%d" alt=""></div>'%(' proj-wm-full' if full else '',pid,img,V)
 def projnav(pv,pt,nv,nt):
     return ('<nav class="proj-nav" aria-label="Navigation entre projets">'
@@ -197,6 +198,9 @@ body = '''
       <a class="proj-card" onclick="showView('proj-postdoc')" role="button" tabindex="0">
         <span class="proj-img"><img src="images/projets/postdoc/acces.jpg?v=%d" loading="lazy" draggable="false" alt="Les mobilités transfrontalières franco-belges"></span>
         <span class="proj-cap"><span class="proj-role">%s</span><span class="proj-title">%s</span></span></a>
+      <a class="proj-card" onclick="showView('proj-ec4585')" role="button" tabindex="0">
+        <span class="proj-img"><img src="images/projets/ec4585/acces.jpg?v=%d" loading="lazy" draggable="false" alt="EC-45/85"></span>
+        <span class="proj-cap"><span class="proj-role">%s</span><span class="proj-title">%s</span></span></a>
     </div>
   </div>
 </section>
@@ -206,6 +210,7 @@ body = '''
  V, L("Doctoral project","Projet doctoral"), L("Geography of the invisible","Géographie de l'invisible"),
  V, L("Master's project","Projet de master"), L("Appropriating public space","Appropriation de l'espace public"),
  V, L("Postdoctoral project","Projet postdoctoral"), L("Cross-border mobilities","Les mobilités transfrontalières"),
+ V, L("Architecture research","Recherche architecturale"), L("EC-45/85","EC-45/85"),
 )
 
 DOCTORAL_TALKS = '''
@@ -356,7 +361,57 @@ body += '''
  L("Outputs","Productions"), master_thesis_output+OUTP(book),
  L("Graphic documents","Documents graphiques"),
  CITE+'<div class="fig-section"><h3 class="fig-h">%s</h3>%s</div>'%(L("Maps","Cartographies"),master_docs),
- projnav('proj-doctoral',DT,'proj-postdoc',PT))
+ projnav('proj-doctoral',DT,'proj-ec4585',ET))
+
+# EC-45/85
+ec_desc_fr=("Programme de recherche financé par le Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministère de la Culture), 2016–2021, dirigé par Xavier Dousson (LACTH, ENSA Paris-Val de Seine). "
+"Le projet interroge le devenir de cinq équipements culturels emblématiques du second XX<sup>e</sup>&nbsp;siècle — le Musée national des arts et traditions populaires (Dubuisson), la Maison de la Culture d'Amiens (Sonrel, Duthilleul et Gogois), la Maison de la Culture de Grenoble (Wogenscky), Le Volcan au Havre (Niemeyer) et le Musée de l'Arles antique (Ciriani) — à travers leurs mémoires, leurs appropriations populaires et leur réception médiatique (photographies, cartes postales, films, matériaux d'archives).<br><br>"
+"Recrutée d'abord comme stagiaire depuis l'ENSAPVS (2019–2020), j'ai ensuite collaboré au projet en tant qu'auto-entrepreneuse (2020–2021) et pris en charge l'intégralité de la production filmique dédiée au MNATP : retranscription des entretiens, dérushage, structuration thématique, réalisation et montage du film «&nbsp;Les musées meurent aussi&nbsp;», ainsi que des capsules filmiques de restitution des entretiens.")
+ec_desc_en=("Research programme funded by the Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministry of Culture), 2016–2021, led by Xavier Dousson (LACTH, ENSA Paris-Val de Seine). "
+"The project examines the futures of five emblematic post-war cultural buildings — the Musée national des arts et traditions populaires (Dubuisson), the Maison de la Culture in Amiens (Sonrel, Duthilleul and Gogois), the Maison de la Culture in Grenoble (Wogenscky), Le Volcan in Le Havre (Niemeyer), and the Musée de l'Arles antique (Ciriani) — through their memories, popular appropriations, and media reception (photographs, postcards, films, archival materials).<br><br>"
+"Initially recruited as an intern from ENSAPVS (2019–2020), I then collaborated on the project as a self-employed contractor (2020–2021), taking full responsibility for the film production dedicated to the MNATP: interview transcription, footage review, thematic structuring, direction and editing of the film «&nbsp;Les musées meurent aussi&nbsp;», and of short film capsules documenting the interviews.")
+body += '''
+<section class="view proj-view" id="view-proj-ec4585">
+  <div class="wrap">
+    <div class="proj-hero">%s<div class="proj-hero-in">
+    <a class="proj-back" onclick="showView(\'projects\')" role="button" tabindex="0">%s</a>
+    <p class="proj-meta">%s</p>
+    <div class="proj-cols">
+      <div class="proj-info">
+        <h1 class="proj-h1"><em>EC-45/85 : Les réalisations culturelles 1945–1985 en France, une architecture du XXI<sup>e</sup>&nbsp;siècle&nbsp;?</em></h1>
+        <p class="proj-affil">%s</p>
+      </div>
+      <div class="proj-right">
+        <div class="proj-resume"><p>%s</p></div>
+      </div>
+    </div>
+    <div class="proj-talks-full">
+      <p class="proj-lbl">%s</p>
+      <div class="proj-outputs">
+        <div class="group">
+          <h3><span class="en">Film</span><span class="fr">Film</span></h3>
+          <div class="entry"><div class="yr">2021</div><div>
+            <p class="t">«&nbsp;Les musées meurent aussi&nbsp;»</p>
+            <p class="src"><span class="en">Documentary film on the MNATP. Direction, editing, interview transcription and structuring. EC-45/85 research programme.</span><span class="fr">Film documentaire sur le MNATP. Réalisation, montage, retranscription et structuration des entretiens. Programme de recherche EC-45/85.</span> · <a class="online" href="https://vimeo.com/605535419" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">View on Vimeo</span><span class="fr">Voir sur Vimeo</span></span><span aria-hidden="true">↗</span></a></p></div></div>
+        </div>
+        <div class="group">
+          <h3><span class="en">Public presentation</span><span class="fr">Présentation publique</span></h3>
+          <div class="entry"><div class="yr">2022</div><div>
+            <p class="t">«&nbsp;La mémoire en œuvre. Recherche et archives d\'architecture&nbsp;»</p>
+            <p class="src"><span class="en">Public presentation of the EC-45/85 programme, cycle "Héritages du XX<sup>e</sup>&nbsp;siècle". Cité de l\'architecture et du patrimoine, Paris, 23 May 2022.</span><span class="fr">Présentation publique du programme EC-45/85, cycle «&nbsp;Héritages du XX<sup>e</sup>&nbsp;siècle&nbsp;». Cité de l\'architecture et du patrimoine, Paris, 23 mai 2022.</span></p></div></div>
+        </div>
+      </div>
+    </div>
+    </div></div>
+    %s
+  </div>
+</section>
+''' % (wm('ec4585'), L("← Projects","← Projets"),
+ L("Architecture research · 2019–2021","Recherche architecturale · 2019–2021"),
+ L("Programme BRAUP – Ministry of Culture<br>LACTH, ENSA Paris-Val de Seine · 2019–2021<br>dir. Xavier Dousson","Programme BRAUP – Ministère de la Culture<br>LACTH, ENSA Paris-Val de Seine · 2019–2021<br>dir. Xavier Dousson"),
+ L(ec_desc_en,ec_desc_fr),
+ L("Outputs","Productions"),
+ projnav('proj-master',MT,'proj-postdoc',PT))
 
 # POSTDOC
 body += '''
@@ -393,7 +448,7 @@ body += '''
  rit_h3,
  L("Since 2026 · LARSH, UPHF · RITMEA project<br>in collaboration with Thomas Pfirsch and Guillaume Schmitt","2026–présent · LARSH, UPHF · projet RITMEA<br>en collaboration avec Thomas Pfirsch et Guillaume Schmitt"),
  rit_body, rit_link,
- projnav('proj-master',MT,'proj-doctoral',DT))
+ projnav('proj-ec4585',ET,'proj-doctoral',DT))
 
 # CV
 body += '''
