@@ -210,7 +210,7 @@ body = '''
  V, L("Doctoral project","Projet doctoral"), L("Geography of the invisible","Géographie de l'invisible"),
  V, L("Master's project","Projet de master"), L("Appropriating public space","Appropriation de l'espace public"),
  V, L("Postdoctoral project","Projet postdoctoral"), L("Cross-border mobilities","Les mobilités transfrontalières"),
- V, L("Architecture research","Recherche architecturale"), L("EC-45/85","EC-45/85"),
+ V, L("Architecture research","Recherche architecturale"), L("Cultural buildings 1945–1985 in France","Les réalisations culturelles 1945–1985 en France"),
 )
 
 DOCTORAL_TALKS = '''
