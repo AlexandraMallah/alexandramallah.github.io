@@ -422,7 +422,7 @@ body += '''
             <p class="src"><span class="en">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span><span class="fr">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span></p></div></div>
         </div>
         <div class="group">
-          <h3><span class="en">Public presentation</span><span class="fr">Présentation publique</span></h3>
+          <h3><span class="en">Public engagement</span><span class="fr">Médiation scientifique et culturelle</span></h3>
           <div class="entry"><div class="yr">2022</div><div>
             <p class="t">«&nbsp;La mémoire en œuvre. Recherche et archives d\'architecture&nbsp;»</p>
             <p class="src"><span class="en">Public presentation of the EC-45/85 programme, cycle "Héritages du XX<sup>e</sup>&nbsp;siècle". Cité de l\'architecture et du patrimoine, Paris, 23 May 2022.</span><span class="fr">Présentation publique du programme EC-45/85, cycle «&nbsp;Héritages du XX<sup>e</sup>&nbsp;siècle&nbsp;». Cité de l\'architecture et du patrimoine, Paris, 23 mai 2022.</span></p></div></div>
