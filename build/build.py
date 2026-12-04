@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=167
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=168
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -364,12 +364,12 @@ body += '''
  projnav('proj-doctoral',DT,'proj-ec4585',ET))
 
 # EC-45/85
-ec_desc_fr=("Programme de recherche financé par le Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministère de la Culture), 2016–2021, dirigé par Xavier Dousson (LACTH, ENSA Paris-Val de Seine). "
+ec_desc_fr=("Programme de recherche financé par le Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministère de la Culture), 2016–2021, dirigé par Xavier Dousson (LACTH, ENSAP de Lille). "
 "Le projet interroge le devenir de cinq équipements culturels emblématiques du second XX<sup>e</sup>&nbsp;siècle — le Musée national des arts et traditions populaires (Dubuisson), la Maison de la Culture d'Amiens (Sonrel, Duthilleul et Gogois), la Maison de la Culture de Grenoble (Wogenscky), Le Volcan au Havre (Niemeyer) et le Musée de l'Arles antique (Ciriani) — à travers leurs mémoires, leurs appropriations populaires et leur réception médiatique (photographies, cartes postales, films, matériaux d'archives).<br><br>"
-"Recrutée d'abord comme stagiaire depuis l'ENSAPVS (2019–2020), j'ai ensuite collaboré au projet en tant qu'auto-entrepreneuse (2020–2021) et pris en charge l'intégralité de la production filmique dédiée au MNATP : retranscription des entretiens, dérushage, structuration thématique, réalisation et montage du film «&nbsp;L'histoire d'une perte : le cas du MNATP&nbsp;» (31'07, avec Guillaume Meigneux), ainsi que des capsules filmiques de restitution des entretiens.")
-ec_desc_en=("Research programme funded by the Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministry of Culture), 2016–2021, led by Xavier Dousson (LACTH, ENSA Paris-Val de Seine). "
+"Stagiaire de recherche depuis l'ENSAP de Lille (novembre 2019 – juillet 2020), puis assistante de recherche (prestataire, septembre 2020 – septembre 2021). Chargée de la production filmique dédiée au MNATP : retranscription des entretiens, dérushage, structuration thématique, réalisation et montage du film «&nbsp;L'histoire d'une perte : le cas du MNATP&nbsp;» (31'07, avec Guillaume Meigneux), ainsi que de plusieurs capsules filmiques de restitution des entretiens.")
+ec_desc_en=("Research programme funded by the Bureau de la recherche architecturale, urbaine et paysagère (BRAUP, Ministry of Culture), 2016–2021, led by Xavier Dousson (LACTH, ENSAP de Lille). "
 "The project examines the futures of five emblematic post-war cultural buildings — the Musée national des arts et traditions populaires (Dubuisson), the Maison de la Culture in Amiens (Sonrel, Duthilleul and Gogois), the Maison de la Culture in Grenoble (Wogenscky), Le Volcan in Le Havre (Niemeyer), and the Musée de l'Arles antique (Ciriani) — through their memories, popular appropriations, and media reception (photographs, postcards, films, archival materials).<br><br>"
-"Initially recruited as an intern from ENSAPVS (2019–2020), I then collaborated on the project as a self-employed contractor (2020–2021), taking full responsibility for the film production dedicated to the MNATP: interview transcription, footage review, thematic structuring, direction and editing of the film «&nbsp;L'histoire d'une perte : le cas du MNATP&nbsp;» (31'07, with Guillaume Meigneux), and of short film capsules documenting the interviews.")
+"Research intern from ENSAP de Lille (November 2019 – July 2020), then research assistant (self-employed contractor, September 2020 – September 2021). Responsible for the film production dedicated to the MNATP: interview transcription, footage review, thematic structuring, direction and editing of the film «&nbsp;L'histoire d'une perte : le cas du MNATP&nbsp;» (31'07, with Guillaume Meigneux), and of several short film capsules documenting the interviews.")
 body += '''
 <section class="view proj-view" id="view-proj-ec4585">
   <div class="wrap">
@@ -408,20 +408,14 @@ body += '''
             <p class="t"><span class="en">François Goven — Inspector General of Heritage</span><span class="fr">François Goven — Inspecteur général des Patrimoines</span></p>
             <p class="src"><span class="en">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span><span class="fr">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
-            <p class="t"><span class="en">Martine Segalen — Socio-anthropologist</span><span class="fr">Martine Segalen — Socio-anthropologue</span></p>
-            <p class="src"><span class="en">Entretien in situ. MNATP (worked there 1972–1996). Jardin d\'acclimatation, Paris.</span><span class="fr">Entretien in situ. MNATP (y a travaillé de 1972 à 1996). Jardin d\'acclimatation, Paris.</span></p></div></div>
+            <p class="t"><span class="en">Jean-François Cabestan — Architect, architectural historian</span><span class="fr">Jean-François Cabestan — Architecte, historien de l\'architecture</span></p>
+            <p class="src"><span class="en">Entretien ex situ. MNATP.</span><span class="fr">Entretien ex situ. MNATP.</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Camille Robert — Filmmaker</span><span class="fr">Camille Robert — Réalisatrice</span></p>
             <p class="src"><span class="en">Entretien ex situ. Filmed the closure of the MNATP (2012–2013).</span><span class="fr">Entretien ex situ. A filmé la fermeture du MNATP (2012–2013).</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
-            <p class="t"><span class="en">Laurent Dreano — Director, Maison de la culture d\'Amiens</span><span class="fr">Laurent Dreano — Directeur, Maison de la culture d\'Amiens</span></p>
+            <p class="t"><span class="en">Laurent Dreano &amp; Jérôme Araujo — Director &amp; Secretary General, Maison de la culture d\'Amiens</span><span class="fr">Laurent Dreano &amp; Jérôme Araujo — Directeur &amp; Secrétaire général, Maison de la culture d\'Amiens</span></p>
             <p class="src"><span class="en">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
-          <div class="entry"><div class="yr">2021</div><div>
-            <p class="t"><span class="en">Jérôme Araujo — Secretary General, Maison de la culture d\'Amiens</span><span class="fr">Jérôme Araujo — Secrétaire général, Maison de la culture d\'Amiens</span></p>
-            <p class="src"><span class="en">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
-          <div class="entry"><div class="yr">2021</div><div>
-            <p class="t"><span class="en">Jean-Maur Lyonnet — Architect, collaborator of Oscar Niemeyer</span><span class="fr">Jean-Maur Lyonnet — Architecte, collaborateur d\'Oscar Niemeyer</span></p>
-            <p class="src"><span class="en">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span><span class="fr">Itinéraire in situ. Le Volcan, Le Havre (Oscar Niemeyer, 1982).</span></p></div></div>
         </div>
         <div class="group">
           <h3><span class="en">Public engagement</span><span class="fr">Médiation scientifique et culturelle</span></h3>
@@ -437,7 +431,7 @@ body += '''
 </section>
 ''' % (wm('ec4585'), L("← Projects","← Projets"),
  L("Architecture research · 2019–2021","Recherche architecturale · 2019–2021"),
- L("Programme BRAUP – Ministry of Culture<br>LACTH, ENSA Paris-Val de Seine · 2019–2021<br>dir. Xavier Dousson","Programme BRAUP – Ministère de la Culture<br>LACTH, ENSA Paris-Val de Seine · 2019–2021<br>dir. Xavier Dousson"),
+ L("Programme BRAUP – Ministry of Culture<br>LACTH, ENSAP de Lille · 2019–2021<br>dir. Xavier Dousson","Programme BRAUP – Ministère de la Culture<br>LACTH, ENSAP de Lille · 2019–2021<br>dir. Xavier Dousson"),
  L(ec_desc_en,ec_desc_fr),
  L("Outputs","Productions"),
  projnav('proj-master',MT,'proj-postdoc',PT))
