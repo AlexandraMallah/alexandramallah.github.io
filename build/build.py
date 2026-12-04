@@ -383,6 +383,11 @@ body += '''
       </div>
       <div class="proj-right">
         <div class="proj-resume"><p>%s</p></div>
+        <p style="margin-top:12px">
+          <a class="online" href="https://aau.archi.fr/contrat-de-recherche/ec-45-85-les-realisations-culturelles-1945-1985-en-france-une-architecture-du-xxie-siecle/" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">EC-45/85 programme page</span><span class="fr">Page du programme EC-45/85</span></span><span aria-hidden="true">↗ <span class="en">Programme</span><span class="fr">Programme</span></span></a>
+          &ensp;·&ensp;
+          <a class="online" href="https://hal.science/hal-03760920" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">Deliverable 1 (HAL)</span><span class="fr">Livrable 1 (HAL)</span></span><span aria-hidden="true">↗ <span class="en">Deliverable 1</span><span class="fr">Livrable 1</span></span></a>
+        </p>
       </div>
     </div>
     <div class="proj-talks-full">
