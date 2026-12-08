@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=172
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=173
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -400,22 +400,22 @@ body += '''
             <p class="src"><span class="en">Documentary film (31\'07). Direction: Alexandra Mallah &amp; Guillaume Meigneux; editing: Alexandra Mallah. EC-45/85 research programme.</span><span class="fr">Film documentaire (31\'07). Réalisation : Alexandra Mallah &amp; Guillaume Meigneux ; montage : Alexandra Mallah. Programme EC-45/85.</span> · <a class="online" href="https://vimeo.com/605535419" target="_blank" rel="noopener"><span class="vis-hidden"><span class="en">View on Vimeo</span><span class="fr">Voir sur Vimeo</span></span><span aria-hidden="true">↗</span></a></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Marie-Charlotte Calafat — Head of Collections, Mucem</span><span class="fr">Marie-Charlotte Calafat — responsable des collections, Mucem</span></p>
-            <p class="src"><span class="en">Entretien ex situ. MNATP collections transferred to Mucem, Marseille.</span><span class="fr">Entretien ex situ. Collections du MNATP transférées au Mucem, Marseille.</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Entretien ex situ. MNATP collections transferred to Mucem, Marseille.</span><span class="fr">Capsule filmique de restitution de l'entretien. Entretien ex situ. Collections du MNATP transférées au Mucem, Marseille.</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Laurent Lehmann — Agence Dubuisson</span><span class="fr">Laurent Lehmann — Agence Dubuisson</span></p>
-            <p class="src"><span class="en">Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span><span class="fr">Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span><span class="fr">Capsule filmique de restitution de l'entretien. Entretien ex situ. MNATP (Jean Dubuisson &amp; Michel Jausserand, 1972).</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">François Goven — Inspector General of Heritage</span><span class="fr">François Goven — Inspecteur général des Patrimoines</span></p>
-            <p class="src"><span class="en">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span><span class="fr">Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span><span class="fr">Capsule filmique de restitution de l'entretien. Entretien ex situ. MNATP. Cité de l\'architecture et du patrimoine, Paris.</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Jean-François Cabestan — Architect, architectural historian</span><span class="fr">Jean-François Cabestan — Architecte, historien de l\'architecture</span></p>
-            <p class="src"><span class="en">Entretien ex situ. MNATP.</span><span class="fr">Entretien ex situ. MNATP.</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Entretien ex situ. MNATP.</span><span class="fr">Capsule filmique de restitution de l'entretien. Entretien ex situ. MNATP.</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Camille Robert — Filmmaker</span><span class="fr">Camille Robert — Réalisatrice</span></p>
-            <p class="src"><span class="en">Entretien ex situ. Filmed the closure of the MNATP (2012–2013).</span><span class="fr">Entretien ex situ. A filmé la fermeture du MNATP (2012–2013).</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Entretien ex situ. Filmed the closure of the MNATP (2012–2013).</span><span class="fr">Capsule filmique de restitution de l'entretien. Entretien ex situ. A filmé la fermeture du MNATP (2012–2013).</span></p></div></div>
           <div class="entry"><div class="yr">2021</div><div>
             <p class="t"><span class="en">Laurent Dreano &amp; Jérôme Araujo — Director &amp; Secretary General, Maison de la culture d\'Amiens</span><span class="fr">Laurent Dreano &amp; Jérôme Araujo — Directeur &amp; Secrétaire général, Maison de la culture d\'Amiens</span></p>
-            <p class="src"><span class="en">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
+            <p class="src"><span class="en">Short film capsule documenting the interview. Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span><span class="fr">Capsule filmique de restitution de l'entretien. Itinéraire in situ. Maison de la culture d\'Amiens (Pierre Sonrel, 1965).</span></p></div></div>
         </div>
         <div class="group">
           <h3><span class="en">Public engagement</span><span class="fr">Médiation scientifique et culturelle</span></h3>
