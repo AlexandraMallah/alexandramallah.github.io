@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=176
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=177
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -462,9 +462,15 @@ body += '''
     <div class="proj-talks-full">
       <div class="group">
         <h3><span class="en">Research seminars</span><span class="fr">Séminaires de recherche</span></h3>
-        <div class="entry forthcoming"><div class="yr">2026</div><div>
-          <p class="t">« Comprendre les pratiques de mobilités des frontalier·es franco-belges par le prisme du géotracking » <span class="status"><span class="en">Abstract accepted</span><span class="fr">Résumé accepté</span></span></p>
+        <div class="entry"><div class="yr">2026</div><div>
+          <p class="t">« Comprendre les pratiques de mobilités des frontalier·es franco-belges par le prisme du géotracking »</p>
           <p class="src"><span class="en">Workshop of the MUTISE axis, CPER RITMEA project – Fédération de Recherche TTM (Hauts-de-France) “Axe 6 : Impact socio-économique et territorial des mutations de la mobilité : bilan et perspectives du CPER RITMEA dans les Hauts-de-France”, Valenciennes, 3 December 2026.</span><span class="fr">Workshop de l’axe MUTISE du projet CPER RITMEA – Fédération de Recherche TTM (Hauts-de-France) « Axe 6 : Impact socio-économique et territorial des mutations de la mobilité : bilan et perspectives du CPER RITMEA dans les Hauts-de-France », Valenciennes, 3 décembre 2026.</span></p></div></div>
+      </div>
+      <div class="group">
+        <h3><span class="en">Publications</span><span class="fr">Publications</span></h3>
+        <div class="entry forthcoming"><div class="yr">2028</div><div>
+          <p class="t">« La frontière clignotante. Inégalités, travail et arrangements familiaux dans l'espace de vie de Français·es résidant en Belgique » <span class="status"><span class="en">Abstract accepted</span><span class="fr">Résumé accepté</span></span></p>
+          <p class="src"><span class="en">With Thomas Pfirsch and Guillaume Schmitt</span><span class="fr">Avec Thomas Pfirsch et Guillaume Schmitt</span> — <em>Espace, populations, sociétés</em></p></div></div>
       </div>
     </div>
     %s
