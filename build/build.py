@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=182
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=183
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -661,9 +661,9 @@ pass  # font replaced globally in base.html
 # palette : warm beige/gold -> cool albatre/slate/petrol
 H=H.replace('--bg:#f7f2ea','--bg:#f4f3ef')
 H=H.replace('--surface:#fffdf8','--surface:#fafaf8').replace('#fffdf8','#fafaf8')
-H=H.replace('--ink:#3d342a','--ink:#292d31')
-H=H.replace('--ink-soft:#7a6a55','--ink-soft:#565b61')
-H=H.replace('--ink-faint:#a4967f','--ink-faint:#8c9097')
+H=H.replace('--ink:#1a1a1a','--ink:#1a1a1a')  # already neutral
+H=H.replace('--ink-soft:#555555','--ink-soft:#555555')  # already neutral
+H=H.replace('--ink-faint:#999999','--ink-faint:#999999')  # already neutral
 H=H.replace('#8a6d3b','#3e5c66')   # gold -> petrol (accent), 2 occurrences
 H=H.replace('--gold-soft:#b89b6a','--gold-soft:#7c97a0')
 H=H.replace('--line:#e7ddcc','--line:#e1e0da')
