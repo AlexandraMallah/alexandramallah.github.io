@@ -194,9 +194,8 @@
 
   /* Lists */
   .group{margin-bottom:8px}
-  .group h3{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--ink);margin:0 0 2px;padding-bottom:5px;border-bottom:1px solid var(--line)}
-  .entry{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:4px 0;border-bottom:1px solid var(--line-soft)}
-  .entry:last-child{border-bottom:none}
+  .group h3{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--ink);margin:0 0 2px;padding-bottom:5px}
+  .entry{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:4px 0;}
   .entry .yr{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:400;padding-top:2px;white-space:nowrap}
   .entry .t{margin:0 0 1px;font-size:15.5px;color:var(--ink);line-height:1.4}
   .entry .src{margin:0;font-size:13.5px;color:var(--ink);line-height:1.4}
@@ -223,11 +222,9 @@
   .menu a::after{content:"";position:absolute;left:0;bottom:-3px;width:100%;height:1px;background:var(--gold);
     transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
   .menu a:hover::after,.menu a.active::after{transform:scaleX(1)}
-  h2{position:relative;padding-bottom:14px}
+  h2{position:relative;padding-bottom:0}
   h2::after{content:"";position:absolute;left:0;bottom:0;width:48px;height:2px;background:var(--gold);
     transform:scaleX(1);transform-origin:left;transition:transform .7s cubic-bezier(.2,.6,.2,1) .15s}
-  h2.reveal::after{transform:scaleX(0)}
-  h2.reveal.in::after{transform:scaleX(1)}
   .entry{position:relative;transition:background .25s ease}
   .entry::before{content:"";position:absolute;left:-16px;top:7px;bottom:7px;width:2px;background:var(--gold);
     transform:scaleY(0);transform-origin:center;transition:transform .25s ease}

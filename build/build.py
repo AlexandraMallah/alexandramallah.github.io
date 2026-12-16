@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=184
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=185
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -648,7 +648,7 @@ css='''
   .cite p{margin:11px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-soft);max-width:680px}
   .cite a{color:var(--gold);text-decoration:none}
   .cite a:hover{text-decoration:underline}
-  .cv-cat{font-family:var(--serif);font-weight:500;font-size:23px;color:var(--ink);margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .cv-cat{font-family:var(--serif);font-weight:500;font-size:23px;color:var(--ink);margin:22px 0 8px;padding-bottom:0}
   @media(max-width:760px){.proj-grid{grid-template-columns:1fr 1fr;gap:12px}}
   @media(max-width:480px){.proj-grid{grid-template-columns:1fr}}
 '''
