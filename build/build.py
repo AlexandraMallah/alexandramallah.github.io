@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=183
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=184
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -664,8 +664,8 @@ H=H.replace('--surface:#fffdf8','--surface:#fafaf8').replace('#fffdf8','#fafaf8'
 H=H.replace('--ink:#1a1a1a','--ink:#1a1a1a')  # already neutral
 H=H.replace('--ink-soft:#555555','--ink-soft:#555555')  # already neutral
 H=H.replace('--ink-faint:#999999','--ink-faint:#999999')  # already neutral
-H=H.replace('#8a6d3b','#3e5c66')   # gold -> petrol (accent), 2 occurrences
-H=H.replace('--gold-soft:#b89b6a','--gold-soft:#7c97a0')
+# gold already black in base.html
+# gold-soft already neutral in base.html
 H=H.replace('--line:#e7ddcc','--line:#e1e0da')
 H=H.replace('--line-soft:#efe7d8','--line-soft:#ecebe6')
 H=H.replace('rgba(247,242,234,.9)','rgba(244,243,239,.9)')   # sticky header bg
