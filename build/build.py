@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=180
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=181
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -596,7 +596,7 @@ css='''
   .proj-outputs .src,.proj-outputs .t{text-align:justify;-webkit-hyphens:none;hyphens:none}
   .eyebrow{font-size:14px;letter-spacing:.14em}
   .home-affil{font-size:13.5px;color:var(--ink-mid);margin:2px 0 0;letter-spacing:.01em}
-  .cv-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 30px}
+  .cv-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 16px}
   .cv-head h2{margin:0}
   .proj-nav .pn{position:fixed;top:50%;transform:translateY(-50%);z-index:30;display:flex;align-items:center;gap:12px;text-decoration:none;cursor:pointer}
   .proj-nav .pn-prev{left:22px}
@@ -648,7 +648,7 @@ css='''
   .cite p{margin:11px 0 0;font-size:13.5px;line-height:1.55;color:var(--ink-soft);max-width:680px}
   .cite a{color:var(--gold);text-decoration:none}
   .cite a:hover{text-decoration:underline}
-  .cv-cat{font-family:var(--serif);font-weight:500;font-size:23px;color:var(--ink);margin:40px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--gold-soft)}
+  .cv-cat{font-family:var(--serif);font-weight:500;font-size:23px;color:var(--ink);margin:22px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
   @media(max-width:760px){.proj-grid{grid-template-columns:1fr 1fr;gap:12px}}
   @media(max-width:480px){.proj-grid{grid-template-columns:1fr}}
 '''
