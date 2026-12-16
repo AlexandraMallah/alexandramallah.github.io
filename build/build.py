@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=177
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=178
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -657,7 +657,7 @@ H=H.replace("</style>",css+"</style>",1)
 # ===== Theme « Albâtre & ardoise » : titres Spectral + palette froide =====
 H=H.replace('Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500',
             'Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500')
-H=H.replace("--serif:'Fraunces', Georgia, serif","--serif:'Spectral', Georgia, serif")
+pass  # font replaced globally in base.html
 # palette : warm beige/gold -> cool albatre/slate/petrol
 H=H.replace('--bg:#f7f2ea','--bg:#f4f3ef')
 H=H.replace('--surface:#fffdf8','--surface:#fafaf8').replace('#fffdf8','#fafaf8')
