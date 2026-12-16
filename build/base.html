@@ -81,12 +81,12 @@
   .brand{font-family:var(--serif);font-size:23px;font-weight:600;color:var(--ink);
     white-space:nowrap;cursor:pointer}
   .menu{display:flex;align-items:center;gap:24px;font-size:13.5px;letter-spacing:.04em}
-  .menu a{color:var(--ink-soft);text-transform:uppercase;font-weight:400;cursor:pointer}
-  .menu a:hover{color:var(--gold);text-decoration:none}
-  .menu a.active{color:var(--gold)}
-  .lang-btn{font-family:var(--sans);font-size:12px;letter-spacing:.06em;border:1px solid var(--line);
-    background:var(--surface);color:var(--ink-soft);border-radius:999px;padding:6px 13px;cursor:pointer;transition:.2s}
-  .lang-btn:hover{border-color:var(--gold-soft);color:var(--gold)}
+  .menu a{color:var(--ink);text-transform:uppercase;font-weight:400;cursor:pointer}
+  .menu a:hover{color:var(--ink);text-decoration:none}
+  .menu a.active{color:var(--ink)}
+  .lang-btn{font-family:var(--sans);font-size:12px;letter-spacing:.06em;border:none;
+    background:none;color:var(--ink);padding:0;cursor:pointer;transition:.2s}
+  .lang-btn:hover{color:var(--ink)}
   .burger{display:none;background:none;border:none;font-size:24px;color:var(--ink);cursor:pointer}
 
   /* Views */
@@ -97,7 +97,7 @@
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.6,.2,1),transform .6s cubic-bezier(.2,.6,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}}
-  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+  .eyebrow{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
   h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,6vw,60px);line-height:1.08;margin:0 0 24px;letter-spacing:.005em}
   h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,38px);line-height:1.12;margin:0 0 18px}
   h3{font-family:var(--serif);font-weight:600;font-size:24px;margin:0 0 10px}
