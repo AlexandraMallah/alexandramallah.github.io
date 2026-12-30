@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=192
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=194
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -171,8 +171,9 @@ ORD_odo=["voies-feminines-selon-leur-date-de-bapteme","production-des-odonymes-p
 ORD_tr=["construction-du-corpus-de-recherche","schemes-temporels-et-spatiaux","visibilite-des-ecritures-approche-temporelle","panneaux-publicitaires","synthese-des-geographies-des-memoires"]
 
 doc_docs = CITE + sec_block("doctoral","section-collages","Collages féminicides","Feminicide collages",ORD_collages,ar="3/2")+sec_block("doctoral","section-odonymes","Odonymie","Odonymy",ORD_odo,ar="3/2")+sec_block("doctoral","section-pantheon","Place du Panthéon","Place du Panthéon",ar="3/4")+sec_block("doctoral","section-transversale","Documents transversaux","Cross-cutting documents",ORD_tr,ar="2/3")
+CAP["francais-en-belgique-belges-en-france"]=("Français·es en Belgique, par province, et Belges en France, par département, 2021","French nationals in Belgium, by province, and Belgians in France, by département, 2021","ritmea","2026")
 ORD_flux=["france-vers-pays-voisins","flux-entre-regions","flux-entre-arrondissements","flux-entre-communes","actifs-hdf-travaillant-en-belgique","salaries-belges-travaillant-en-hdf"]
-postdoc_docs = sec_block("postdoc","section-diagnostic","Diagnostic territorial","Territorial diagnosis",["continuite-urbaine-frontiere","part-des-etrangers-metropole-lilloise","francais-en-belgique-etrangers-en-france","revenu-median-hdf-belgique","prix-median-maisons-lille-bruxelles"]+ORD_flux,ar="3/4")
+postdoc_docs = sec_block("postdoc","section-diagnostic","Diagnostic territorial","Territorial diagnosis",["continuite-urbaine-frontiere","part-des-etrangers-metropole-lilloise","francais-en-belgique-etrangers-en-france","francais-en-belgique-belges-en-france"]+ORD_flux+["revenu-median-hdf-belgique","prix-median-maisons-lille-bruxelles"],ar="3/4")
 ORD_master=["distribution-collages-folie-mericourt"]
 master_docs = gallery("master","",ORD_master,ar="9/10")
 
@@ -475,7 +476,7 @@ body += '''
         <p style="margin-top:12px">%s</p>
       </div>
     </div>
-    <p class="proj-funding"><span class="en">This work has received support under the CPER RITMEA project (Research and Innovation in Eco-responsible and Autonomous Transport and Mobility), with the support of the European Union (ERDF), the French State and the Hauts-de-France Region.</span><span class="fr">Ce travail a bénéficié d’une aide au titre du CPER RITMEA (Recherche et Innovation en Transports et Mobilité Éco-responsables et Autonomes), avec le soutien de l’Union européenne (FEDER), de l’État et de la Région Hauts-de-France.</span></p>
+    <p class="proj-funding"><span class="en">Funding: research conducted as part of a postdoctoral position funded by the CPER RITMEA.</span><span class="fr">Financement : recherche menée dans le cadre d’un postdoctorat financé par le CPER RITMEA.</span></p>
     <div class="proj-talks-full">
       <div class="group">
         <h3><span class="en">Research seminars</span><span class="fr">Séminaires de recherche</span></h3>
@@ -657,6 +658,8 @@ css='''
   .fig-grid .schema, .fig-grid .doc{width:100%;margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
   .fig-grid .schema img, .fig-grid .doc img{width:100%;height:auto;aspect-ratio:var(--fig-ar,3/2);object-fit:contain;object-position:center;background:#fff;box-sizing:border-box}
   #view-proj-postdoc .fig-grid .schema img{object-position:center top}
+  #view-proj-postdoc .fig-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media(max-width:820px){#view-proj-postdoc .fig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .proj-funding{margin:26px 0 0;font-size:14px;line-height:1.55;color:var(--ink-soft)}
   .fig-grid .fig-nat img{aspect-ratio:auto;object-fit:fill;height:auto}
   .fig-grid figcaption{padding:11px 14px 13px;border-top:1px solid var(--line-soft);font-size:13px;line-height:1.42}
