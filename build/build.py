@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=185
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=188
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -54,7 +54,8 @@ rit_body=re.findall(r'<p>.*?</p>',ritmea,re.S)[0]
 # ---------- captions ----------
 SRC={"own":("Source : A. Mallah","Source: A. Mallah"),
  "opendata":("Source : Open Data Paris &amp; A. Mallah","Source: Open Data Paris &amp; A. Mallah"),
- "apur":("Source : APUR &amp; A. Mallah","Source: APUR &amp; A. Mallah"),"none":None}
+ "apur":("Source : APUR &amp; A. Mallah","Source: APUR &amp; A. Mallah"),
+ "ritmea":("CPER RITMEA · LARSH – UPHF","CPER RITMEA · LARSH – UPHF"),"none":None}
 CAP={
 "geographie-des-collages-contre-les-feminicides":("Géographie des collages contre les féminicides, de 2019 à 2024, à Paris","Geography of anti-femicide collages, 2019–2024 · Paris","own","2025"),
 "visibilite-des-collages":("Niveau de visibilité des collages selon leur rue d'implantation, à Paris","Visibility of collages by street where posted · Paris","apur","2025"),
@@ -81,6 +82,19 @@ CAP={
 "panneaux-publicitaires":("Les panneaux publicitaires : espace de la page, écriture et hauteur d'affichage","Advertising panels: page space, writing and display height","own","2025"),
 }
 # documents affichés à leur hauteur naturelle (pas de cadre à ratio imposé)
+CAP.update({
+"continuite-urbaine-frontiere":("Continuité urbaine de part et d'autre de la frontière franco-belge, à l'échelle de la métropole lilloise","Urban continuity across the French–Belgian border, at the scale of the Lille metropolitan area","ritmea","2026"),
+"france-vers-pays-voisins":("Résident·es de France travaillant dans un pays voisin, par pays de travail, 2022","Residents of France working in a neighbouring country, by country of work, 2022","ritmea","2026"),
+"flux-entre-regions":("Flux domicile-travail entre régions : les Hauts-de-France, les régions voisines et la Belgique, 2022","Commuting flows between regions: Hauts-de-France, neighbouring regions and Belgium, 2022","ritmea","2026"),
+"flux-entre-arrondissements":("Flux domicile-travail entre arrondissements : les Hauts-de-France et les territoires voisins, 2022","Commuting flows between arrondissements: Hauts-de-France and neighbouring territories, 2022","ritmea","2026"),
+"flux-entre-communes":("Flux domicile-travail entre communes : les Hauts-de-France, la France et la Belgique, 2022","Commuting flows between municipalities: Hauts-de-France, France and Belgium, 2022","ritmea","2026"),
+"actifs-hdf-travaillant-en-belgique":("Actif·ves des Hauts-de-France travaillant en Belgique, par arrondissement, 2021-2022","Workers from Hauts-de-France employed in Belgium, by arrondissement, 2021–2022","ritmea","2026"),
+"salaries-belges-travaillant-en-hdf":("Salarié·es résidant en Belgique et travaillant dans les Hauts-de-France, des arrondissements belges vers les zones d'emploi, 2021","Employees living in Belgium and working in Hauts-de-France, from Belgian arrondissements to employment zones, 2021","ritmea","2026"),
+"francais-en-belgique-etrangers-en-france":("Part de Français·es par commune belge et part d'étranger·es par commune française, autour des communes de l'enquête, 2021-2022","Share of French nationals by Belgian municipality and of foreign nationals by French municipality, around the survey municipalities, 2021–2022","ritmea","2026"),
+"part-des-etrangers-metropole-lilloise":("Part des étranger·es dans la population, par commune, à l'échelle de la métropole lilloise, 2021-2022","Share of foreign nationals in the population, by municipality, Lille metropolitan area, 2021–2022","ritmea","2026"),
+"revenu-median-hdf-belgique":("Revenu médian rapporté à la médiane nationale, par commune des Hauts-de-France et de Belgique, 2021","Median income relative to the national median, by municipality, Hauts-de-France and Belgium, 2021","ritmea","2026"),
+"prix-median-maisons-lille-bruxelles":("Prix médian de vente des maisons, par commune, de Lille à Bruxelles, 2025","Median house sale price, by municipality, from Lille to Brussels, 2025","ritmea","2026"),
+})
 NAT={"synthese-des-geographies-des-memoires"}
 PHOTOS={
 "rue-bouvier-janvier-2023":("Rue Bouvier, Paris · janvier 2023","Rue Bouvier, Paris · January 2023","2023"),
@@ -157,6 +171,9 @@ ORD_odo=["voies-feminines-selon-leur-date-de-bapteme","production-des-odonymes-p
 ORD_tr=["construction-du-corpus-de-recherche","schemes-temporels-et-spatiaux","visibilite-des-ecritures-approche-temporelle","panneaux-publicitaires","synthese-des-geographies-des-memoires"]
 
 doc_docs = CITE + sec_block("doctoral","section-collages","Collages féminicides","Feminicide collages",ORD_collages,ar="3/2")+sec_block("doctoral","section-odonymes","Odonymie","Odonymy",ORD_odo,ar="3/2")+sec_block("doctoral","section-pantheon","Place du Panthéon","Place du Panthéon",ar="3/4")+sec_block("doctoral","section-transversale","Documents transversaux","Cross-cutting documents",ORD_tr,ar="2/3")
+ORD_flux=["france-vers-pays-voisins","flux-entre-regions","flux-entre-arrondissements","flux-entre-communes","actifs-hdf-travaillant-en-belgique","salaries-belges-travaillant-en-hdf"]
+postdoc_docs = (sec_block("postdoc","section-territoire","Contexte socio-territorial","Socio-territorial context",["continuite-urbaine-frontiere","part-des-etrangers-metropole-lilloise","francais-en-belgique-etrangers-en-france","revenu-median-hdf-belgique","prix-median-maisons-lille-bruxelles"],ar="3/4")
+  +sec_block("postdoc","section-flux","Mobilités pendulaires","Commuting",ORD_flux,ar="3/4"))
 ORD_master=["distribution-collages-folie-mericourt"]
 master_docs = gallery("master","",ORD_master,ar="9/10")
 
@@ -473,9 +490,11 @@ body += '''
           <p class="src"><span class="en">With Thomas Pfirsch and Guillaume Schmitt</span><span class="fr">Avec Thomas Pfirsch et Guillaume Schmitt</span> — <em>Espace, populations, sociétés</em></p></div></div>
       </div>
     </div>
-    %s
-    <p class="proj-copy">© 2026 Alexandra Mallah<span class="foot-lic"><span class="en">Figures licensed under </span><span class="fr">Figures sous licence </span><a class="lic-inline" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></span></p>
     </div></div>
+    <h2 class="proj-sec">%s</h2>
+    %s
+    %s
+    <p class="proj-copy">© 2026 Alexandra Mallah<span class="foot-lic"><span class="en">Figures licensed under </span><span class="fr">Figures sous licence </span><a class="lic-inline" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a></span></p>
   </div>
 </section>
 ''' % (wm('postdoc',full=True), L("← Projects","← Projets"),
@@ -483,6 +502,7 @@ body += '''
  rit_h3,
  L("Since 2026 · LARSH, UPHF · RITMEA project<br>in collaboration with Thomas Pfirsch and Guillaume Schmitt","2026–présent · LARSH, UPHF · projet RITMEA<br>en collaboration avec Thomas Pfirsch et Guillaume Schmitt"),
  rit_body, rit_link,
+ L("Graphic documents","Documents graphiques"), postdoc_docs,
  projnav('proj-ec4585',ET,'proj-doctoral',DT))
 
 # CV
@@ -492,6 +512,17 @@ body += '''
     <div class="cv-head">
       <h2><span class="en">Curriculum vit&aelig;</span><span class="fr">Curriculum vit&aelig;</span></h2>
       <a class="docs-jump" href="cv-alexandra-mallah.pdf" target="_blank" rel="noopener">%s <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="cv-cat"><span class="en">Current position</span><span class="fr">Situation actuelle</span></p>
+    <div class="group">
+      <div class="entry"><div class="yr">2026–</div><div>
+        <p class="t"><span class="en">Postdoctoral researcher</span><span class="fr">Postdoctorante</span></p>
+        <p class="src">LARSH – Université Polytechnique Hauts-de-France. <span class="en">RITMEA project.</span><span class="fr">Projet RITMEA.</span></p>
+      </div></div>
+      <div class="entry"><div class="yr"></div><div>
+        <p class="t"><span class="en">Associated researcher</span><span class="fr">Chercheuse associée</span></p>
+        <p class="src">UMR 8504 Géographie-cités, CNRS – Université Paris 1 Panthéon-Sorbonne.</p>
+      </div></div>
     </div>
     <p class="cv-cat">%s</p>
     %s
@@ -561,7 +592,7 @@ css='''
   #view-proj-postdoc{padding-top:0;padding-bottom:0}
   #view-proj-postdoc .proj-hero-in{padding:54px 0 26px}
   #view-proj-postdoc .proj-copy{margin-top:auto}
-  #view-proj-postdoc .proj-copy{text-align:center;color:var(--ink-faint);font-size:13.5px;margin:auto 0 0}
+  #view-proj-postdoc .proj-copy{text-align:center;color:var(--ink-faint);font-size:13.5px;margin:auto 0 0;padding:34px 0 18px}
   body:has(#view-proj-postdoc.active)>footer{display:none}
   /* ---- Refonte projets ---- */
   .proj-h{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:42px 0 16px}
