@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import re, os
 HERE=os.path.dirname(os.path.abspath(__file__)); OUT=os.path.join(HERE,"..","index.html")
-H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=188
+H=open(os.path.join(HERE,"base.html"),encoding="utf-8").read(); V=190
 IMGROOT=os.path.join(HERE,"..","images","projets")
 
 def between(a,b,s=H): i=s.index(a); return s[i:s.index(b,i)]
@@ -498,9 +498,9 @@ body += '''
   </div>
 </section>
 ''' % (wm('postdoc',full=True), L("← Projects","← Projets"),
- L("Postdoctoral project · 2026–present","Projet postdoctoral · 2026–présent"),
+ L("Postdoctoral project · 2026–2027","Projet postdoctoral · 2026–2027"),
  rit_h3,
- L("Since 2026 · LARSH, UPHF · RITMEA project<br>in collaboration with Thomas Pfirsch and Guillaume Schmitt","2026–présent · LARSH, UPHF · projet RITMEA<br>en collaboration avec Thomas Pfirsch et Guillaume Schmitt"),
+ L("2026–2027 · LARSH, UPHF · RITMEA project<br>in collaboration with Thomas Pfirsch and Guillaume Schmitt","2026–2027 · LARSH, UPHF · projet RITMEA<br>en collaboration avec Thomas Pfirsch et Guillaume Schmitt"),
  rit_body, rit_link,
  L("Graphic documents","Documents graphiques"), postdoc_docs,
  projnav('proj-ec4585',ET,'proj-doctoral',DT))
@@ -515,14 +515,8 @@ body += '''
     </div>
     <p class="cv-cat"><span class="en">Current position</span><span class="fr">Situation actuelle</span></p>
     <div class="group">
-      <div class="entry"><div class="yr">2026–</div><div>
-        <p class="t"><span class="en">Postdoctoral researcher</span><span class="fr">Postdoctorante</span></p>
-        <p class="src">LARSH – Université Polytechnique Hauts-de-France. <span class="en">RITMEA project.</span><span class="fr">Projet RITMEA.</span></p>
-      </div></div>
-      <div class="entry"><div class="yr"></div><div>
-        <p class="t"><span class="en">Associated researcher</span><span class="fr">Chercheuse associée</span></p>
-        <p class="src">UMR 8504 Géographie-cités, CNRS – Université Paris 1 Panthéon-Sorbonne.</p>
-      </div></div>
+      <div class="entry"><div class="yr">2026–27</div><div><p class="t"><span class="en">Postdoctoral researcher at LARSH, Université Polytechnique Hauts-de-France, RITMEA project</span><span class="fr">Postdoctorante au LARSH, Université Polytechnique Hauts-de-France, projet RITMEA</span></p></div></div>
+      <div class="entry"><div class="yr">2025–</div><div><p class="t"><span class="en">Associated researcher at UMR 8504 Géographie-cités, CNRS – Université Paris 1 Panthéon-Sorbonne</span><span class="fr">Chercheuse associée à l’UMR 8504 Géographie-cités, CNRS – Université Paris 1 Panthéon-Sorbonne</span></p></div></div>
     </div>
     <p class="cv-cat">%s</p>
     %s
@@ -662,6 +656,7 @@ css='''
   .fig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:18px;max-height:none;overflow:visible;align-items:stretch}
   .fig-grid .schema, .fig-grid .doc{width:100%;margin:0;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
   .fig-grid .schema img, .fig-grid .doc img{width:100%;height:auto;aspect-ratio:var(--fig-ar,3/2);object-fit:contain;object-position:center;background:#fff;box-sizing:border-box}
+  #view-proj-postdoc .fig-grid .schema img{object-position:center top}
   .fig-grid .fig-nat img{aspect-ratio:auto;object-fit:fill;height:auto}
   .fig-grid figcaption{padding:11px 14px 13px;border-top:1px solid var(--line-soft);font-size:13px;line-height:1.42}
   .fig-grid figcaption .lic{display:inline-block;margin-top:6px;font-size:9.5px;letter-spacing:.05em;color:var(--ink-faint);text-decoration:none;opacity:.7}
